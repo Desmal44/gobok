@@ -1,21 +1,21 @@
 [gd_scene format=3 uid="uid://bs263jbpev5rm"]
 
 [ext_resource type="Script" uid="uid://cwe7hasrhgll4" path="res://player.gd" id="1_4flbx"]
-[ext_resource type="Texture2D" uid="uid://bkrshe7eudogx" path="res://ManFace.png" id="2_onrkg"]
+[ext_resource type="Texture2D" uid="uid://cxqnxyi6mbsko" path="res://piss man.png" id="2_onrkg"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_onrkg"]
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_onrkg"]
 
 [node name="Player" type="CharacterBody2D" unique_id=712805946]
 script = ExtResource("1_4flbx")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=2132349387]
 offset = Vector2(0, -15)
-zoom = Vector2(3, 3)
+zoom = Vector2(4, 4)
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1160847100]
-position = Vector2(0, -9.536743e-07)
-scale = Vector2(0.08928572, 0.08888889)
+position = Vector2(0, -5.9604645e-08)
+scale = Vector2(0.032133676, 0.03)
 texture = ExtResource("2_onrkg")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=908182104]
-shape = SubResource("RectangleShape2D_onrkg")
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1004873547]
+shape = SubResource("CapsuleShape2D_onrkg")

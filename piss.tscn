@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://b2finvb4d1rce"]
+
+[ext_resource type="Script" uid="uid://brm7faqih6yg" path="res://piss.gd" id="1_0r3va"]
+[ext_resource type="Texture2D" uid="uid://btvydupb38i1b" path="res://piss.png" id="1_a1rh4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0r3va"]
+size = Vector2(8, 2)
+
+[node name="piss" type="Area2D" unique_id=813975428]
+script = ExtResource("1_0r3va")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1552881503]
+shape = SubResource("RectangleShape2D_0r3va")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=179027757]
+texture = ExtResource("1_a1rh4")
